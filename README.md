@@ -20,6 +20,12 @@ My work brings together software engineering, machine learning, robotics, and th
 
 Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
 
+## Engineering portfolio
+
+[Explore the complete engineering and research portfolio](portfolio/README.md)
+
+My earlier applied ML work includes 17 Jupyter notebook projects spanning Keras neural network experiments, NLP, computer vision, speech and audio, and Hugging Face / Gradio deployment. These learning and integration projects complement my current work on intelligent systems and research architectures. Historical notebooks remain private pending attribution, data and credential review.
+
 ## Technical focus
 
 | Area | Skills and interests |
