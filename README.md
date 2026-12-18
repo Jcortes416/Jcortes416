@@ -34,24 +34,31 @@ Research prototypes and simulations are presented as research, not certified pro
 
 [Explore the engineering and research portfolio](portfolio/README.md#university-of-toronto-artificial-intelligence-coursework-2024) for more context.
 
-
 ## Technical focus
 
 | Area | Technical capabilities |
 | --- | --- |
-| **AI safety & systems architecture** | Runtime action validation, policy enforcement, evidence-grounded decision-making, auditability, safety evaluation |
-| **Machine learning & deep learning** | Python, NumPy, scikit-learn, TensorFlow/Keras; supervised learning, CNNs, LSTMs, variational autoencoders, transfer learning, model evaluation |
-| **LLM systems & multimodal AI** | Agent orchestration, retrieval and embeddings, NLP, transformer-model integration, speech-to-text, computer vision |
-| **Autonomous systems & robotics** | ROS 2, navigation and pathfinding, kinematic simulation, belief-state reasoning, risk-aware control and validation |
-| **AI memory & data infrastructure** | PostgreSQL, SQL, Supabase, temporal provenance, access control and row-level security, memory retrieval and audit trails |
-| **Software & product engineering** | JavaScript/TypeScript, React, React Native/Expo, API design, full-stack development, debugging and systems integration |
-| **Research engineering** | Hypothesis-driven experiments, baseline comparisons, data-leakage checks, cross-validation, ROC-AUC and F1 evaluation, reproducible benchmarks, Git/GitHub and automated testing |
+| **Intelligent systems architecture** | Autonomous agent design, decision validation, modular AI architectures, systems integration and debugging |
+| **Algorithm design & computational reasoning** | Hypothesis representation, uncertainty, belief revision, probabilistic reasoning and experimental algorithm development |
+| **AI safety, assurance & governance** | Runtime action validation, policy enforcement, independent verification, evidence-grounded decisions, audit trails and safety evaluation |
+| **Machine learning & deep learning** | Python, NumPy, scikit-learn, TensorFlow/Keras; classification, regression, CNNs, LSTMs, variational autoencoders, transfer learning and model evaluation |
+| **LLM systems & multimodal AI** | Agent orchestration, retrieval, embeddings, NLP, transformer-model integration, speech recognition and computer vision |
+| **Autonomous systems & robotics** | ROS 2, navigation, pathfinding, kinematic simulation, belief-state reasoning and risk-aware control |
+| **AI memory & data infrastructure** | PostgreSQL, SQL, Supabase, structured and neural memory research, temporal provenance, row-level security and auditability |
+| **Software & product engineering** | JavaScript/TypeScript, React, React Native/Expo, APIs, full-stack architecture, deployment and automated testing |
+| **Research engineering** | Hypothesis-driven experimentation, prospective protocols, strong baseline comparisons, ablations, negative controls, cross-validation, leakage checks and reproducible benchmarks |
+
+### Interdisciplinary research
+
+I draw on the **humanities, social sciences and natural sciences** — including history and philosophy of science, political theory, digital humanities and scientific methodology — to develop computational hypotheses and investigate questions about knowledge, agency, authority, coordination and technological change.
+
+Current research directions include autonomous scientific discovery, computational epistemology, paradigm change, and verifiable decision architectures. These are experimental research programmes, not claims of established algorithmic novelty or production readiness.
 
 ## Research direction
 
 **Validate before acting.**
 
-I am interested in independent verification and evidence-grounded decision-making for autonomous systems. My goal is to turn ideas from science and humanities into testable computational architectures, measure their limitations, and build technology that supports people rather than replacing their agency.
+I am interested in independent verification and evidence-grounded decision-making for autonomous systems. My goal is to translate insights from the humanities, social sciences and natural sciences into testable computational architectures, measure their limitations, and build technology that supports people rather than replacing their agency.
 
 I value reproducible experiments, explicit assumptions, honest reporting of negative results, and clear distinctions between prototypes and validated capabilities.
 
