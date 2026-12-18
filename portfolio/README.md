@@ -45,7 +45,7 @@ The Keras notebook contains model fitting and evaluation; several language and d
 | Robotics and motion validation | How can an autonomous system reason about safe navigation? | Simulation, sensor integration, control boundaries and validation | [Public research showcase](https://goodness-tech.com/) |
 | Scientific reasoning | How can computational systems compare hypotheses and decide what evidence to collect? | Experimental design, algorithmic reasoning, reproducible baselines | Independent experimental research direction |
 | Computational epistemology | How can reasoning systems recognize limitations of their own observations? | Hypothesis spaces, uncertainty and information acquisition | Independent experimental research direction |
-| Human-centered applications | How can software encourage real-world community participation? | Product architecture, interface design and full-stack integration | [Friends Zone](https://friendszn.com/) |
+| Human-centered applications | How can software encourage real-world community participation? | Product architecture, interface design and full-stack integration | [Friends Z](https://friendszn.com/) |
 
 No proprietary implementation, internal benchmark data or private repository code is published here. The research directions are summaries of areas of work; detailed source releases require review.
 
