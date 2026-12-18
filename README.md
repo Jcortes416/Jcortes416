@@ -1,12 +1,12 @@
 # Jessie Cortes
 
-**Founder, Goodness Technology | AI systems & research engineering | University of Toronto**
+**Founder, Goodness Technology | AI systems & research engineering | University of Toronto undergraduate**
 
 Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [Friends Zone](https://friendszn.com/) · [Contact](mailto:jessie.cortes@mail.utoronto.ca)
 
 I build and investigate human-centered intelligent systems, with a focus on how AI can evaluate evidence, validate decisions, and act reliably in real-world environments.
 
-My work brings together software engineering, machine learning, robotics, and the history and philosophy of science. I am a University of Toronto undergraduate and the founder of Goodness Technology.
+My work brings together software engineering, machine learning, robotics, and the history and philosophy of science. My applied AI foundation includes University of Toronto School of Continuing Studies Artificial Intelligence Certificate coursework undertaken in 2024; my current work focuses on intelligent-system reliability and research engineering.
 
 ## Selected work
 
@@ -20,11 +20,21 @@ My work brings together software engineering, machine learning, robotics, and th
 
 Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
 
-## Engineering portfolio
+## Applied AI coursework — University of Toronto (2024)
 
-[Explore the complete engineering and research portfolio](portfolio/README.md)
+[Artificial Intelligence Certificate](https://learn.utoronto.ca/programs-courses/certificates/artificial-intelligence) · School of Continuing Studies
 
-My earlier applied ML work includes 17 Jupyter notebook projects spanning Keras neural network experiments, NLP, computer vision, speech and audio, and Hugging Face / Gradio deployment. These learning and integration projects complement my current work on intelligent systems and research architectures. Historical notebooks remain private pending attribution, data and credential review.
+| Selected project | Technical contribution and evidence |
+| --- | --- |
+| **Breast-cancer classification** | Four-layer LSTM; 96.49% accuracy and 0.958 F1 in the original coursework evaluation (validation data reused). |
+| **Breast-cancer reproducibility benchmark** | Later independent baseline: 97.08% held-out accuracy and 0.9975 ROC-AUC using logistic regression, selected by training-fold CV. Educational ML experiment, not clinical validation. |
+| **Flower classification** | VGG16 transfer-learning model comparisons; 87.36% highest recorded test accuracy during iterative coursework experiments (test set repeatedly evaluated). |
+| **Hotel review intelligence** | BERT/RoBERTa experimentation, random forest regression, topic modeling and a LangChain chatbot; sentiment evaluation limitations documented. |
+| **Variational autoencoder & intelligent agents** | Convolutional image reconstruction, 2D latent spaces, probabilistic grid-world agents and a lecture-assistant capstone. |
+
+[Explore the engineering and research portfolio](portfolio/README.md#university-of-toronto-artificial-intelligence-coursework-2024) for more context.
+
+The 17 earlier practice notebooks are supporting learning exercises and integrations, not 17 independent research projects. Archived sources are subject to data, licensing, and credential review.
 
 ## Technical focus
 
