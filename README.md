@@ -38,13 +38,15 @@ The 17 earlier practice notebooks are supporting learning exercises and integrat
 
 ## Technical focus
 
-| Area | Skills and interests |
+| Area | Technical capabilities |
 | --- | --- |
-| AI & machine learning | Model evaluation, neural architectures, NLP, inference, experimental design |
-| Autonomous systems | Runtime validation, robotics simulation, ROS 2, risk-aware decision systems |
-| Software & data engineering | Python, JavaScript / TypeScript, React, APIs, PostgreSQL, systems integration |
-| Research engineering | Hypothesis-driven experiments, benchmarks, reproducibility, technical documentation |
-| Product development | System architecture, prototyping, human-centered design, full-stack applications |
+| **AI safety & systems architecture** | Runtime action validation, policy enforcement, evidence-grounded decision-making, auditability, safety evaluation |
+| **Machine learning & deep learning** | Python, NumPy, scikit-learn, TensorFlow/Keras; supervised learning, CNNs, LSTMs, variational autoencoders, transfer learning, model evaluation |
+| **LLM systems & multimodal AI** | Agent orchestration, retrieval and embeddings, NLP, transformer-model integration, speech-to-text, computer vision |
+| **Autonomous systems & robotics** | ROS 2, navigation and pathfinding, kinematic simulation, belief-state reasoning, risk-aware control and validation |
+| **AI memory & data infrastructure** | PostgreSQL, SQL, Supabase, temporal provenance, access control and row-level security, memory retrieval and audit trails |
+| **Software & product engineering** | JavaScript/TypeScript, React, React Native/Expo, API design, full-stack development, debugging and systems integration |
+| **Research engineering** | Hypothesis-driven experiments, baseline comparisons, data-leakage checks, cross-validation, ROC-AUC and F1 evaluation, reproducible benchmarks, Git/GitHub and automated testing |
 
 ## Research direction
 
