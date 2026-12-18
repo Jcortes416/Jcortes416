@@ -52,7 +52,7 @@ The 17 earlier practice notebooks are supporting learning exercises and integrat
 
 **Validate before acting.**
 
-I am interested in independent verification and evidence-grounded decision-making for autonomous systems. My goal is to turn ideas from science and philosophy into testable computational architectures, measure their limitations, and build technology that supports people rather than replacing their agency.
+I am interested in independent verification and evidence-grounded decision-making for autonomous systems. My goal is to turn ideas from science and humanities into testable computational architectures, measure their limitations, and build technology that supports people rather than replacing their agency.
 
 I value reproducible experiments, explicit assumptions, honest reporting of negative results, and clear distinctions between prototypes and validated capabilities.
 
