@@ -10,19 +10,15 @@ I build and research reliable AI systems, with a focus on machine learning, robo
 
 ## Selected work
 
-| Project | Technical focus | Project material |
+| Project | Technical focus | Public material |
 | --- | --- | --- |
 | **Goodness Memory Engine** | AI memory infrastructure, temporal provenance, inspectability and attribution | [Research showcase](https://goodness-tech.com/) |
 | **V-BAM** | Robotics research, belief correction, simulation and ROS 2 map auditing | [Research showcase](https://goodness-tech.com/) |
 | **Ultra Autonomous Roboto** | Autonomous navigation, reactive pathfinding and kinematic simulation | [Interactive research demo](https://goodness-tech.com/) |
 | **CreativeMagic** | Context-driven creative intelligence and AI prototyping | [Public demo showcase](https://goodness-tech.com/) |
 | **Friends Z** | Human-centered product engineering, privacy-conscious local discovery and community coordination | [Product and beta information](https://friendszn.com/) |
-| **NorthBridge Placements** | Full-stack placement marketplace, employer workflows, impact dashboards, REST APIs and PostgreSQL persistence | [GitHub repository (private)](https://github.com/jessiecortes/north-bridge-platform) |
-| **Microdoses of Well-being** | Mobile-first bilingual wellbeing prototype, guided practices, browser-local progress and journaling | [GitHub repository (private)](https://github.com/jessiecortes/microdoses-app) |
 
-NorthBridge and Microdoses use portable React/TypeScript and pnpm workspaces with documented native development, reproducible builds and GitHub Actions. NorthBridge uses Express, PostgreSQL and Drizzle ORM; Microdoses runs as a standalone browser application. Both are demonstration projects; Microdoses is not a clinically validated or monitored service.
-
-Research prototypes and simulations are presented as research, not certified production safety systems. Private repositories require authorized access.
+Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
 
 ## Applied AI coursework — University of Toronto (2024-2025)
 
@@ -49,7 +45,7 @@ Research prototypes and simulations are presented as research, not certified pro
 | **LLM systems & multimodal AI** | Agent orchestration, retrieval, embeddings, NLP, transformer-model integration, speech recognition and computer vision |
 | **Autonomous systems & robotics** | ROS 2, navigation, pathfinding, kinematic simulation, belief-state reasoning and risk-aware control |
 | **AI memory & data infrastructure** | PostgreSQL, SQL, Supabase, structured and neural memory research, temporal provenance, row-level security and auditability |
-| **Software & product engineering** | JavaScript/TypeScript, React, React Native/Expo, Vite, Express, REST APIs, pnpm workspaces, full-stack architecture, GitHub Actions, deployment and automated testing |
+| **Software & product engineering** | JavaScript/TypeScript, React, React Native/Expo, APIs, full-stack architecture, deployment and automated testing |
 | **Research engineering** | Hypothesis-driven experimentation, prospective protocols, strong baseline comparisons, ablations, negative controls, cross-validation, leakage checks and reproducible benchmarks |
 
 ### Interdisciplinary research
