@@ -1,12 +1,14 @@
 # Jessie Cortes
 
-**Founder, Goodness Technology | AI systems & research engineering | University of Toronto undergraduate**
+**AI Systems & Research Engineering | Founder, Goodness Technology | University of Toronto Undergraduate**
 
 Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [Friends Z](https://friendszn.com/) · [Contact](mailto:jessie.cortes@mail.utoronto.ca)
 
-I build and investigate human-centered intelligent systems, with a focus on how AI can evaluate evidence, validate decisions, and act reliably in real-world environments.
+## About
 
-My work brings together software engineering, machine learning, robotics, and the history and philosophy of science. My applied AI foundation includes University of Toronto School of Continuing Studies Artificial Intelligence Certificate coursework undertaken in 2024; my current work focuses on intelligent-system reliability and research engineering.
+I build and research reliable AI systems, with a focus on machine learning, robotics and autonomous decision-making. As founder of Goodness Technology and an undergraduate at the University of Toronto, I investigate how intelligent systems can evaluate evidence, validate actions and operate within verifiable constraints.
+
+My background combines applied machine learning, software architecture and the humanities. I translate research questions into working prototypes, reproducible experiments and measurable engineering results — guided by a simple principle: **Validate before acting.**
 
 ## Selected work
 
