@@ -8,8 +8,6 @@ Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [F
 
 I build and research reliable AI systems, with a focus on machine learning, robotics and autonomous decision-making. As founder of Goodness Technology and an undergraduate at the University of Toronto, I investigate how intelligent systems can evaluate evidence, validate actions and operate within verifiable constraints.
 
-My background combines applied machine learning, software architecture and the humanities. I translate research questions into working prototypes, reproducible experiments and measurable engineering results — guided by a simple principle: **Validate before acting.**
-
 ## Selected work
 
 | Project | Technical focus | Public material |
