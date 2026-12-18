@@ -20,7 +20,7 @@ My work brings together software engineering, machine learning, robotics, and th
 
 Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
 
-## Applied AI coursework — University of Toronto (2024)
+## Applied AI coursework — University of Toronto (2024-2025)
 
 [Artificial Intelligence Certificate](https://learn.utoronto.ca/programs-courses/certificates/artificial-intelligence) · School of Continuing Studies
 
