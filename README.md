@@ -2,7 +2,7 @@
 
 **Founder, Goodness Technology | AI systems & research engineering | University of Toronto undergraduate**
 
-Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [Friends Zone](https://friendszn.com/) · [Contact](mailto:jessie.cortes@mail.utoronto.ca)
+Toronto, Canada · [Research & demonstrations](https://goodness-tech.com/) · [Friends Z](https://friendszn.com/) · [Contact](mailto:jessie.cortes@mail.utoronto.ca)
 
 I build and investigate human-centered intelligent systems, with a focus on how AI can evaluate evidence, validate decisions, and act reliably in real-world environments.
 
@@ -16,7 +16,7 @@ My work brings together software engineering, machine learning, robotics, and th
 | **V-BAM** | Robotics research, belief correction, simulation and ROS 2 map auditing | [Research showcase](https://goodness-tech.com/) |
 | **Ultra Autonomous Roboto** | Autonomous navigation, reactive pathfinding and kinematic simulation | [Interactive research demo](https://goodness-tech.com/) |
 | **CreativeMagic** | Context-driven creative intelligence and AI prototyping | [Public demo showcase](https://goodness-tech.com/) |
-| **Friends Zone** | Human-centered product engineering, privacy-conscious local discovery and community coordination | [Product and beta information](https://friendszn.com/) |
+| **Friends Z** | Human-centered product engineering, privacy-conscious local discovery and community coordination | [Product and beta information](https://friendszn.com/) |
 
 Research prototypes and simulations are presented as research, not certified production safety systems. Some source repositories are private; the links above lead to public project materials.
 
