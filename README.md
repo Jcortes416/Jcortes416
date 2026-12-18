@@ -34,7 +34,6 @@ Research prototypes and simulations are presented as research, not certified pro
 
 [Explore the engineering and research portfolio](portfolio/README.md#university-of-toronto-artificial-intelligence-coursework-2024) for more context.
 
-The 17 earlier practice notebooks are supporting learning exercises and integrations, not 17 independent research projects. Archived sources are subject to data, licensing, and credential review.
 
 ## Technical focus
 
